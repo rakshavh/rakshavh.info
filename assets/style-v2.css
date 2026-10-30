@@ -255,6 +255,56 @@ a:hover .accent {
     color: #fff;
 }
 
+/* ---- Copy-to-clipboard email ---- */
+
+.copy-email {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 0;
+    border: none;
+    background: transparent;
+    color: var(--body-color);
+    font: inherit;
+    line-height: var(--line-height);
+    cursor: pointer;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 1px;
+    text-decoration-color: var(--text-border);
+}
+
+.copy-email:hover {
+    text-decoration-color: var(--body-color);
+}
+
+/* Icon is a mask so it follows the text colour in light and dark mode */
+.copy-icon {
+    display: inline-block;
+    width: 0.9em;
+    height: 0.9em;
+    background-color: currentColor;
+    -webkit-mask: url('copy.svg') center / contain no-repeat;
+    mask: url('copy.svg') center / contain no-repeat;
+}
+
+.copy-status {
+    color: var(--accent-color);
+    font-size: 14px;
+}
+
+.copy-status:not(:empty) {
+    margin-left: 4px;
+}
+
+/* Keep link text readable when selected (e.g. copying the email address):
+   on hover the text is background-coloured, so the default selection hid it. */
+a::selection,
+a *::selection {
+    color: var(--background);
+    background: var(--accent-color);
+}
+
 
 /* ---- Lists ---- */
 
@@ -519,6 +569,140 @@ nav {
     text-decoration-color: var(--body-color);
 }
 
+/* ---- Project entries with thumbnail ---- */
+
+.project-list li {
+    position: relative;
+    padding: calc(var(--line-px) * 2) 0;
+}
+
+.project-list li:first-child {
+    padding-top: calc(var(--line-px) * 0.5);
+}
+
+.project-list li:last-child {
+    padding-bottom: 0;
+}
+
+/* Same look as hr.section-divider, drawn between projects */
+.project-list li + li::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    border-top: 1px solid var(--body-color-light);
+    opacity: 0.2;
+}
+
+.project-item {
+    display: flex;
+    align-items: center;
+    gap: var(--line-px);
+}
+
+.project-thumb {
+    flex: 0 0 auto;
+    width: 132px;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+
+div.project-thumb {
+    position: relative;
+    overflow: hidden;
+}
+
+.project-thumb iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+/* ---- Projects header + layout toggle ---- */
+
+.projects-header {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: var(--line-px);
+    margin-bottom: var(--line-px);
+}
+
+.projects-header .section-label {
+    margin: 0;
+}
+
+.view-toggle {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    color: var(--body-color-light);
+    font-size: 14px;
+}
+
+.view-toggle button[aria-pressed="true"] {
+    color: var(--body-color);
+    text-decoration: underline;
+    text-decoration-color: var(--text-border);
+    text-underline-offset: 3px;
+}
+
+/* ---- Gallery view ---- */
+
+.project-list.is-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: calc(var(--line-px) * 1.5);
+    row-gap: calc(var(--line-px) * 2.5);
+    padding-top: calc(var(--line-px) * 0.5);
+}
+
+.project-list.is-gallery li {
+    flex-direction: column;
+    align-items: stretch;
+    gap: calc(var(--line-px) * 0.75);
+    padding: 0;
+}
+
+.project-list.is-gallery li + li::before {
+    display: none;
+}
+
+.project-list.is-gallery .project-thumb {
+    width: 100%;
+}
+
+.project-list.is-gallery div.project-thumb:empty {
+    background: var(--background-pale);
+}
+
+.project-list.is-gallery .pub-links {
+    display: inline-block;
+    margin-top: calc(var(--line-px) * 0.25);
+}
+
+/* Highlight on hover (dark block, light text). !important is needed to beat
+   the `text-decoration: underline !important` shorthand on .pub-list links. */
+.pub-list .pub-links a:hover {
+    color: var(--background);
+    background: var(--body-color);
+    text-decoration: none !important;
+}
+
+@media (max-width: 600px) {
+    .project-list.is-gallery {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+.project-text {
+    flex: 1;
+    min-width: 0;
+}
+
 /* ---- Inline links row ---- */
 
 .link-row {
@@ -683,5 +867,9 @@ hr {
     :root {
         --photo-size: 90px;
         --body-size: 15px;
+    }
+
+    .project-thumb {
+        width: 91px;
     }
 }

@@ -121,9 +121,8 @@
 
                 <hr class="section-divider">
                 <p style="margin-top: calc(var(--line-px) * 2);">
-                    Feel free to contact me at <a href="mailto:rakshavh@umich.edu">rakshavh@umich.edu</a><br>
-                    <a href="https://drive.google.com/file/d/1oYO1VHLXfFPbzGBgWHtt1KW4pchKffQT/view?usp=sharing" target="_blank">CV</a> ·
-                    <a href="mailto:rakshavh@umich.edu">email</a> ·
+                    Feel free to contact me at <button type="button" class="copy-email" data-copy="rakshavh@umich.edu" title="Copy email address">rakshavh@umich.edu<span class="copy-icon" aria-hidden="true"></span><span class="copy-status" aria-live="polite"></span></button><br>
+                    <a href="assets/Raksha_CVbase2026.pdf" target="_blank">CV</a> ·
                     <a href="https://www.linkedin.com/in/raksha-vh" target="_blank">linkedin</a> ·
                     <a href="https://substack.com/@rakshavh" target="_blank">substack</a> ·
                     <a href="https://www.rakshavh.info" target="_blank">ux portfolio</a>
@@ -171,9 +170,8 @@
 
                 <hr class="section-divider">
                 <p style="margin-top: calc(var(--line-px) * 2);">
-                    Feel free to contact me at <a href="mailto:rakshavh@umich.edu">rakshavh@umich.edu</a><br>
-                    <a href="https://drive.google.com/file/d/1oYO1VHLXfFPbzGBgWHtt1KW4pchKffQT/view?usp=sharing" target="_blank">CV</a> ·
-                    <a href="mailto:rakshavh@umich.edu">email</a> ·
+                    Feel free to contact me at <button type="button" class="copy-email" data-copy="rakshavh@umich.edu" title="Copy email address">rakshavh@umich.edu<span class="copy-icon" aria-hidden="true"></span><span class="copy-status" aria-live="polite"></span></button><br>
+                    <a href="assets/Raksha_CVbase2026.pdf" target="_blank">CV</a> ·
                     <a href="https://www.linkedin.com/in/raksha-vh" target="_blank">linkedin</a> ·
                     <a href="https://substack.com/@rakshavh" target="_blank">substack</a> ·
                     <a href="https://www.rakshavh.info" target="_blank">ux portfolio</a>
@@ -188,7 +186,7 @@
 
                 <h2 class="section-label">projects &amp; related work</h2>
 
-                <ul class="plain-list pub-list">
+                <ul class="plain-list pub-list project-list">
                     <li>
                         <span class="pub-title">r/AskWomen</span><br>
                         <span class="light-text">Moderation and pseudo-anonymity as enablers of open, respectful dialogue.
@@ -217,11 +215,68 @@
                     </li>
                 </ul>
 
+                <!-- ---- Projects with thumbnails + list/gallery toggle ----
+                Disabled for now. To bring it back: delete the plain list above,
+                and remove this comment's opening and closing lines.
+
+                <div class="projects-header">
+                    <h2 class="section-label">projects &amp; related work</h2>
+                    <div class="view-toggle" role="group" aria-label="Project layout">
+                        <button type="button" class="theme-toggle" data-view="list" aria-pressed="true">list</button>
+                        <span aria-hidden="true">·</span>
+                        <button type="button" class="theme-toggle" data-view="gallery" aria-pressed="false">gallery</button>
+                    </div>
+                </div>
+
+                <ul class="plain-list pub-list project-list" id="project-list">
+                    <li class="project-item">
+                        <img class="project-thumb" src="assets/askwomen.png" alt="r/AskWomen project thumbnail" loading="lazy">
+                        <div class="project-text">
+                            <span class="pub-title">r/AskWomen</span><br>
+                            <span class="light-text">Moderation and pseudo-anonymity as enablers of open, respectful dialogue.
+                                Findings from observing a subreddit where participants engage in conversations
+                                about health, identity, and gender-related issues.</span><br>
+                            <span class="pub-links"><a href="https://drive.google.com/file/d/1zamAc8rosKBX7KMKKPXFiaJMvC4cVaJW/view?usp=drive_link" target="_blank">link</a></span>
+                        </div>
+                    </li>
+                    <li class="project-item">
+                        <img class="project-thumb" src="assets/accesibility.png" alt="Self-checkout kiosk accessibility project thumbnail" loading="lazy">
+                        <div class="project-text">
+                            <span class="pub-title">Accessibility in Self-Checkout Kiosks for Older Adults</span><br>
+                            <span class="light-text">A report examining barriers older adults face at self-checkout kiosks
+                                and proposing inclusive, ability-based design improvements.</span><br>
+                            <span class="pub-links"><a href="https://drive.google.com/file/d/1YsdmWZGKKVPBrXNclYY4cH5NAhQB3IrB/view" target="_blank">link</a></span>
+                        </div>
+                    </li>
+                    <li class="project-item">
+                        <div class="project-thumb">
+                            <iframe src="https://player.vimeo.com/video/1053652333?autoplay=1&amp;muted=1&amp;loop=1&amp;controls=0&amp;title=0&amp;byline=0&amp;portrait=0&amp;dnt=1" allow="autoplay; fullscreen; picture-in-picture" title="Netflix Workspaces project video" loading="lazy"></iframe>
+                        </div>
+                        <div class="project-text">
+                            <span class="pub-title">Netflix Workspaces</span>
+                            <span class="light-text">(Winter 2023)</span><br>
+                            <span class="light-text">Collaborated in a team of 5 with the Netflix UX Research team to
+                                evaluate media review and sharing workflows across production hubs,
+                                identifying opportunities to reduce errors and improve bulk processes.</span><br>
+                            <span class="pub-links"><a href="https://rakshavh.info/netflixworkspace-updated-3" target="_blank">link</a></span>
+                        </div>
+                    </li>
+                    <li class="project-item">
+                        TODO: replace the empty div below with <img class="project-thumb" src="assets/..." alt="...">
+                        <div class="project-thumb" aria-hidden="true"></div>
+                        <div class="project-text">
+                            <span class="pub-title">Unbind: Participatory workshops with rural handicraft communities</span><br>
+                            <span class="light-text">My interest in technology and communities began while working with rural handicraft communities in India, where I facilitated participatory workshops to understand how artisans' local practices could shape sustainability and technology interventions.</span><br>
+                            <span class="pub-links"><a href="https://www.youtube.com/watch?v=3Nn28ELUOmE" target="_blank">link</a></span>
+                        </div>
+                    </li>
+                </ul>
+                -->
+
                 <hr class="section-divider">
                 <p style="margin-top: calc(var(--line-px) * 2);">
-                    Feel free to contact me at <a href="mailto:rakshavh@umich.edu">rakshavh@umich.edu</a><br>
-                    <a href="https://drive.google.com/file/d/1oYO1VHLXfFPbzGBgWHtt1KW4pchKffQT/view?usp=sharing" target="_blank">CV</a> ·
-                    <a href="mailto:rakshavh@umich.edu">email</a> ·
+                    Feel free to contact me at <button type="button" class="copy-email" data-copy="rakshavh@umich.edu" title="Copy email address">rakshavh@umich.edu<span class="copy-icon" aria-hidden="true"></span><span class="copy-status" aria-live="polite"></span></button><br>
+                    <a href="assets/Raksha_CVbase2026.pdf" target="_blank">CV</a> ·
                     <a href="https://www.linkedin.com/in/raksha-vh" target="_blank">linkedin</a> ·
                     <a href="https://substack.com/@rakshavh" target="_blank">substack</a> ·
                     <a href="https://www.rakshavh.info" target="_blank">ux portfolio</a>
@@ -266,9 +321,8 @@
 
                 <hr class="section-divider">
                 <p style="margin-top: calc(var(--line-px) * 2);">
-                    Feel free to contact me at <a href="mailto:rakshavh@umich.edu">rakshavh@umich.edu</a><br>
-                    <a href="https://drive.google.com/file/d/1oYO1VHLXfFPbzGBgWHtt1KW4pchKffQT/view?usp=sharing" target="_blank">CV</a> ·
-                    <a href="mailto:rakshavh@umich.edu">email</a> ·
+                    Feel free to contact me at <button type="button" class="copy-email" data-copy="rakshavh@umich.edu" title="Copy email address">rakshavh@umich.edu<span class="copy-icon" aria-hidden="true"></span><span class="copy-status" aria-live="polite"></span></button><br>
+                    <a href="assets/Raksha_CVbase2026.pdf" target="_blank">CV</a> ·
                     <a href="https://www.linkedin.com/in/raksha-vh" target="_blank">linkedin</a> ·
                     <a href="https://substack.com/@rakshavh" target="_blank">substack</a> ·
                     <a href="https://www.rakshavh.info" target="_blank">ux portfolio</a>
@@ -305,7 +359,7 @@
             <div class="tab-pane" id="colophon" role="tabpanel" aria-labelledby="tab-colophon">
 
                 <p class="light-text smaller-text">
-                    <b>technical:</b> html, css, vanilla js using cursor and opus 4.7. Hosted on github pages.
+                    <b>technical:</b> html, css, vanilla js using Opus 5.5. Hosted on github pages.
                     Inspired mainly by <a href="https://github.com/abrandenberger/abrandenberger.github.io" target="_blank">this template</a> for the layout and structure,
                     and <a href="https://github.com/SebastinSanty/minimal-research-theme" target="_blank">this template</a> for the content.
                 </p>
@@ -314,9 +368,6 @@
                 </p>
                 <p class="light-text smaller-text">
                     <b>icons:</b> <a href="https://phosphoricons.com/" target="_blank">phosphor icons</a>
-                </p>
-                <p class="light-text smaller-text">
-                    Parts of the content for this website was generated using AI-assisted tools and heavily edited/discarded, written and re-written several times.
                 </p>
                 <hr class="section-divider">
                 <p class="light-text smaller-text">
@@ -344,9 +395,9 @@
                     and get lost even with Google Maps.
                 </p>
                 <p class="light-text smaller-text">
+                    Feel free to contact me at <button type="button" class="copy-email" data-copy="rakshavh@umich.edu" title="Copy email address">rakshavh@umich.edu<span class="copy-icon" aria-hidden="true"></span><span class="copy-status" aria-live="polite"></span></button><br>
                     <b>links:</b>
-                    <a href="https://drive.google.com/file/d/1oYO1VHLXfFPbzGBgWHtt1KW4pchKffQT/view?usp=sharing" target="_blank">CV</a> ·
-                    <a href="mailto:rakshavh@umich.edu">email</a> ·
+                    <a href="assets/Raksha_CVbase2026.pdf" target="_blank">CV</a> ·
                     <a href="https://www.linkedin.com/in/raksha-vh" target="_blank">linkedin</a> ·
                     <a href="https://substack.com/@rakshavh" target="_blank">substack</a> ·
                     <a href="https://www.rakshavh.info" target="_blank">ux portfolio</a>
@@ -486,6 +537,52 @@
             sizeIndex = (sizeIndex + 1) % sizes.length;
             applyTextSize(sizeIndex);
             localStorage.setItem('textSize', sizes[sizeIndex]);
+        });
+
+        // Projects layout toggle (list / gallery)
+        var projectList = document.getElementById('project-list');
+        var viewButtons = document.querySelectorAll('.view-toggle button');
+
+        function applyView(view) {
+            if (!projectList) return;
+            projectList.classList.toggle('is-gallery', view === 'gallery');
+            viewButtons.forEach(function (btn) {
+                btn.setAttribute('aria-pressed', btn.dataset.view === view ? 'true' : 'false');
+            });
+        }
+        try { applyView(localStorage.getItem('projectView') || 'list'); } catch (e) { applyView('list'); }
+
+        viewButtons.forEach(function (btn) {
+            btn.addEventListener('click', function () {
+                applyView(btn.dataset.view);
+                try { localStorage.setItem('projectView', btn.dataset.view); } catch (e) {}
+            });
+        });
+
+        // Click the email address to copy it
+        document.querySelectorAll('.copy-email').forEach(function (btn) {
+            var status = btn.querySelector('.copy-status');
+            var timer;
+            btn.addEventListener('click', function () {
+                var text = btn.dataset.copy;
+                var done = function () {
+                    status.textContent = 'copied';
+                    clearTimeout(timer);
+                    timer = setTimeout(function () { status.textContent = ''; }, 1500);
+                };
+                if (navigator.clipboard && window.isSecureContext) {
+                    navigator.clipboard.writeText(text).then(done, function () {});
+                } else {
+                    var ta = document.createElement('textarea');
+                    ta.value = text;
+                    ta.style.position = 'fixed';
+                    ta.style.opacity = '0';
+                    document.body.appendChild(ta);
+                    ta.select();
+                    try { document.execCommand('copy'); done(); } catch (e) {}
+                    document.body.removeChild(ta);
+                }
+            });
         });
 
         // Add "(opens in new tab)" for screen readers on external links
